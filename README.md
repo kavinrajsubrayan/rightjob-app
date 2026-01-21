@@ -133,3 +133,17 @@ Add or replace with your chosen license (MIT, Apache-2.0, etc.).
 
 ## Contact
 Maintainer: NalanStudent — open issues for support or feature requests.
+
+<img width="1892" height="875" alt="image" src="https://github.com/user-attachments/assets/dac6313c-9458-4313-8497-a2a83832efad" />
+
+<img width="1873" height="870" alt="image" src="https://github.com/user-attachments/assets/7ae10180-c722-41a9-96b4-13ef5d4f154e" />
+
+<img width="1882" height="840" alt="image" src="https://github.com/user-attachments/assets/4363d830-c594-4c3c-b7bf-d71c8234ee2f" />
+
+<img width="1896" height="844" alt="image" src="https://github.com/user-attachments/assets/1bc1af25-a299-449a-834e-2d9ef8658f63" />
+
+<img width="1917" height="869" alt="image" src="https://github.com/user-attachments/assets/f45e5c63-e13d-4f8f-bd00-34b34971039a" />
+
+<img width="1863" height="566" alt="image" src="https://github.com/user-attachments/assets/046b755e-76af-4ab7-b526-86ca2a8fa86f" />
+
+<img width="1887" height="858" alt="image" src="https://github.com/user-attachments/assets/4c707527-b2ac-4ca1-9b25-7e8455a722d1" />
