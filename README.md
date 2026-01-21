@@ -1,6 +1,6 @@
 # RightJob — AI Resume Feedback System
 
-RightJob provides automated, AI-driven feedback on resumes and cover letters to help applicants improve clarity, relevance, and ATS (Applicant Tracking System) compatibility.
+RightJob provides automated, AI-driven feedback on resumes and cover letters to help applicants improve clarity, relevance, and ATS (Applicant Tracking System) compatibility
 
 Description: AI Resume Feedback System
 
